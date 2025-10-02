@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كنوز العملات القديمة - العملات</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">كنوز العملات القديمة</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="coins.html">العملات</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="coins-list" class="container">
+            <h2>مجموعتنا من العملات</h2>
+            <div class="search-filter">
+                <input type="text" id="searchInput" placeholder="ابحث عن عملة...">
+                <select id="filterSelect">
+                    <option value="all">كل الفئات</option>
+                    <option value="libya">عملات رومانية</option>
+                    <option value="islamic">عملات إسلامية</option>
+                    <option value="egyptian">عملات مصرية قديمة</option>
+                </select>
+            </div>
+            <div class="coins-grid" id="coinsGrid">
+                </div>
+        </section>
+        
+        <section id="coin-detail" class="container" style="display:none;">
+            <div id="coinDetailContent">
+                </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2024 كنوز العملات القديمة</p>
+            <div class="social-links">
+                <a href="https://wa.me/218944323756" target="_blank" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> تواصل على واتساب</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
